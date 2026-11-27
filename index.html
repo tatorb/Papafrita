@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mosaico, prueba de la etapa 1</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Mosaico <span>prueba de la etapa 1</span></h1>
+    <p id="stats" aria-live="polite">Sin fotos todavía</p>
+  </header>
+
+  <main>
+    <canvas id="stage" aria-label="Mosaico de fotos"></canvas>
+    <p id="hint">Tocá <strong>Reproducir</strong> para ver cómo se forma el retrato</p>
+  </main>
+
+  <footer>
+    <div class="row">
+      <button id="play" class="primary">▶ Reproducir</button>
+      <button data-add="1">+1</button>
+      <button data-add="100">+100</button>
+      <button data-add="1000">+1000</button>
+      <button id="reset">Reiniciar</button>
+    </div>
+    <div class="row">
+      <label class="slider">Teñido
+        <input id="tint" type="range" min="0" max="60" value="15">
+        <output id="tintOut">15%</output>
+      </label>
+      <button id="peek" title="Mantené apretado para comparar">Ver retrato original</button>
+      <button id="fit">Centrar</button>
+    </div>
+    <div class="row">
+      <label class="file">Usar mi retrato
+        <input id="portraitFile" type="file" accept="image/*">
+      </label>
+      <label class="file">Sumar mis fotos
+        <input id="photoFiles" type="file" accept="image/*" multiple>
+      </label>
+    </div>
+  </footer>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
